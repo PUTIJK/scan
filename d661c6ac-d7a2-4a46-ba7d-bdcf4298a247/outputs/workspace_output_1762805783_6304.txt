@@ -1,0 +1,20 @@
+{
+  "scan_type_private_key": true,
+  "scan_type_address": false,
+  "scan_type_public_key": false,
+  "scan_type_mnemonic": false,
+  "network_ethereum": true,
+  "network_bitcoin": false,
+  "network_bsc": false,
+  "network_polygon": true,
+  "network_fantom": false,
+  "network_avalanche": false,
+  "network_moonriver": true,
+  "network_moonbeam": false,
+  "network_cronos": false,
+  "threads": 10,
+  "delay": 100,
+  "timeout": 30,
+  "verbose": true,
+  "save_found_only": true
+}

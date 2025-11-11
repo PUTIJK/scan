@@ -1,0 +1,21 @@
+Bitcoin адреса:
+1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy
+bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq
+
+Ethereum адреса:
+0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb
+0x5aAeb6053f3E94C9b9A09f33669435E7Ef1BeAed
+0x00000000219ab540356cBB839Cbe05303d7705Fa
+
+Приватные ключи:
+5JbqJHqKu7bQZtFjXhUzX1vNk8yLpRm3sTgYhWqEiDfXcVbN9z2AbCdEfGhIjK
+0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef
+
+Seed фразы:
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about
+magic bullet borrow lettuce enroll oxygen people junior cruel ring skin suspect
+
+Mnemonic фразы:
+witch collapse practice feed shame open despair creek road again ice lease
+legal winner thank year wave sausage worth useful legal winner thank yellow

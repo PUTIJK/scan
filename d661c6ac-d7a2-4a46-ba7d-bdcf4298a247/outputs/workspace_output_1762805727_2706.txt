@@ -1,0 +1,2 @@
+516:                    balance = self.check_balance(data, matched_network)
+648:    def check_balance(self, address, network):

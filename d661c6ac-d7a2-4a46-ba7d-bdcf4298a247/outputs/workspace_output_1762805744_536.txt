@@ -1,0 +1,20 @@
+        'total_patterns': total_patterns,
+        'valid_patterns': valid_patterns,
+        'crypto_address_patterns': len([p for p in crypto_patterns.keys() if '🚫 ЗАПРЕЩЕНО' not in p]),
+        'private_key_patterns': len([p for p in private_patterns.keys() if '🚫 ЗАПРЕЩЕНО' not in p]),
+        'categories': categories,
+        'pattern_breakdown': {
+            'Bitcoin и форки': len([p for p in crypto_patterns.keys() if 'Bitcoin' in p or 'Litecoin' in p or 'Dogecoin' in p or 'Dash' in p]),
+            'Ethereum и EVM': len([p for p in crypto_patterns.keys() if any(net in p for net in ['Ethereum', 'BSC', 'Polygon', 'Fantom', 'Avalanche', 'Arbitrum', 'Optimism'])]),
+            'Другие L1': len([p for p in crypto_patterns.keys() if any(net in p for net in ['Solana', 'Tron', 'Ripple', 'Cardano', 'Polkadot', 'Monero', 'Zcash'])]),
+            'Cosmos экосистема': len([p for p in crypto_patterns.keys() if any(net in p for net in ['Cosmos', 'Terra', 'Osmosis'])]),
+            'Прочие сети': len([p for p in crypto_patterns.keys() if any(net in p for net in ['Stellar', 'Algorand', 'NEAR', 'Elrond', 'Filecoin', 'Ton'])])
+        }
+    }
+
+
+    return result
+
+
+if __name__ == "__main__":
+    pass

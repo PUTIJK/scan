@@ -1,0 +1,26 @@
+# АДРЕСА (должны находиться)
+1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb
+bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq
+
+# ПРИВАТНЫЕ КЛЮЧИ (WIF формат для Bitcoin)
+5HueCGU8rMjxEXxiPuD5BDku4MkFqeZyd4dZ1jvhTVqvbTLvyTJ
+KwDiBf89QgGbjEhKnhXJuH7LrciVrZi3qYjgd9M7rFU73sVHnoWn
+L1aW4aubDFB7yfras2S1mN3bqg9nwySY8nkoLmJebSLD5BWv3ENZ
+
+# ПРИВАТНЫЕ КЛЮЧИ (HEX формат 64 символа)
+e9873d79c6d87dc0fb6a5778633389f4453213303da61f20bd67fc233aa33262
+0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+
+# МНЕМОНИЧЕСКИЕ ФРАЗЫ (12 слов)
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about
+army van defense carry jealous true garbage claim echo media make crunch
+
+# МНЕМОНИЧЕСКИЕ ФРАЗЫ (24 слова)
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art
+
+# НЕВАЛИДНЫЕ ДАННЫЕ (не должны находиться)
+invalid_address_123
+not_a_private_key
+random text here
+12345678901234567890

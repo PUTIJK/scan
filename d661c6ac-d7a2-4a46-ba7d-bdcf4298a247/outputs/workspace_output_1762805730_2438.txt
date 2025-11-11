@@ -1,0 +1,8 @@
+    def check_balance(self, address, network):
+        """Real balance checking (requires API implementation)"""
+        # Real API implementation required - returns 0 for now
+        # To implement: use blockchain API (etherscan, blockcypher, etc.)
+        return "0"
+        
+    def clear_results(self):
+        """Clear all results"""

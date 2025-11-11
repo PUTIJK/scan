@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/crypto_extractor_test.py", line 3, in <module>
+    from crypto_extractor import count_cryptocurrencies, CryptoExtractor, PrivateKeyExtractor
+  File "/workspace/crypto_extractor.py", line 356
+    return {
+           ^
+SyntaxError: '{' was never closed

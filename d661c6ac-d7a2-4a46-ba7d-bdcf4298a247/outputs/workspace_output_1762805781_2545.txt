@@ -1,0 +1,5 @@
+            'Другие L1': len([p for p in crypto_patterns.keys() if any(net in p for net in ['Solana', 'Tron', 'Ripple', 'Cardano', 'Polkadot', 'Monero', 'Zcash'])]),
+            'Cosmos экосистема': len([p for p in crypto_patterns.keys() if any(net in p for net in ['Cosmos', 'Terra', 'Osmosis'])]),
+            'Прочие сети': len([p for p in crypto_patterns.keys() if any(net in p for net in ['Stellar', 'Algorand', 'NEAR', 'Elrond', 'Filecoin', 'Ton'])])
+        }
+    }

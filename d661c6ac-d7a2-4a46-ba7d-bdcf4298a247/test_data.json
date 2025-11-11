@@ -1,0 +1,23 @@
+{
+  "wallets": [
+    {
+      "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+      "network": "Bitcoin",
+      "balance": 0.5
+    },
+    {
+      "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb",
+      "network": "Ethereum",
+      "balance": 1.2
+    },
+    {
+      "address": "bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq",
+      "network": "Bitcoin",
+      "type": "bech32"
+    }
+  ],
+  "metadata": {
+    "created": "2024-11-10",
+    "test_address": "0xde0b295669a9fd93d5f28d9ec85e40f4cb697bae"
+  }
+}

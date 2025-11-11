@@ -1,0 +1,196 @@
+{
+  "bitcoin": {
+    "address": {
+      "legacy": "^1[1-9A-HJ-NP-Za-km-z]{25,34}$",
+      "segwit": "^3[1-9A-HJ-NP-Za-km-z]{25,34}$",
+      "bech32": "^bc1[ac-hj-np-z02-9]{8,87}$",
+      "taproot": "^bc1p[ac-hj-np-z02-9]{8,87}$"
+    },
+    "private_key": {
+      "wif": "^[5KL][1-9A-HJ-NP-Za-km-z]{51}$",
+      "wif_compressed": "^[LK][1-9A-HJ-NP-Za-km-z]{51}$",
+      "hex": "^[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "compressed": "^02[0-9a-fA-F]{64}$",
+      "uncompressed": "^04[0-9a-fA-F]{128}$",
+      "hybrid": "^0[346][0-9a-fA-F]{64}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  },
+  "ethereum": {
+    "address": {
+      "standard": "^0x[0-9a-fA-F]{40}$",
+      "checksum": "^0x[0-9a-fA-F]{40}$"
+    },
+    "private_key": {
+      "hex": "^[0-9a-fA-F]{64}$",
+      "with_0x": "^0x[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "uncompressed": "^[0-9a-fA-F]{128}$",
+      "with_0x": "^0x[0-9a-fA-F]{128}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  },
+  "bsc": {
+    "address": {
+      "standard": "^0x[0-9a-fA-F]{40}$",
+      "checksum": "^0x[0-9a-fA-F]{40}$"
+    },
+    "private_key": {
+      "hex": "^[0-9a-fA-F]{64}$",
+      "with_0x": "^0x[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "uncompressed": "^[0-9a-fA-F]{128}$",
+      "with_0x": "^0x[0-9a-fA-F]{128}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  },
+  "polygon": {
+    "address": {
+      "standard": "^0x[0-9a-fA-F]{40}$",
+      "checksum": "^0x[0-9a-fA-F]{40}$"
+    },
+    "private_key": {
+      "hex": "^[0-9a-fA-F]{64}$",
+      "with_0x": "^0x[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "uncompressed": "^[0-9a-fA-F]{128}$",
+      "with_0x": "^0x[0-9a-fA-F]{128}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  },
+  "fantom": {
+    "address": {
+      "standard": "^0x[0-9a-fA-F]{40}$",
+      "checksum": "^0x[0-9a-fA-F]{40}$"
+    },
+    "private_key": {
+      "hex": "^[0-9a-fA-F]{64}$",
+      "with_0x": "^0x[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "uncompressed": "^[0-9a-fA-F]{128}$",
+      "with_0x": "^0x[0-9a-fA-F]{128}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  },
+  "avalanche": {
+    "address": {
+      "x_chain": "X-[a-z0-9]{1,4}[a-z0-9-]{0,43}$",
+      "p_chain": "P-[a-z0-9]{1,4}[a-z0-9-]{0,43}$",
+      "c_chain": "^0x[0-9a-fA-F]{40}$"
+    },
+    "private_key": {
+      "hex": "^[0-9a-fA-F]{64}$",
+      "with_0x": "^0x[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "uncompressed": "^[0-9a-fA-F]{128}$",
+      "with_0x": "^0x[0-9a-fA-F]{128}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  },
+  "moonriver": {
+    "address": {
+      "standard": "^0x[0-9a-fA-F]{40}$",
+      "checksum": "^0x[0-9a-fA-F]{40}$"
+    },
+    "private_key": {
+      "hex": "^[0-9a-fA-F]{64}$",
+      "with_0x": "^0x[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "uncompressed": "^[0-9a-fA-F]{128}$",
+      "with_0x": "^0x[0-9a-fA-F]{128}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  },
+  "moonbeam": {
+    "address": {
+      "standard": "^0x[0-9a-fA-F]{40}$",
+      "checksum": "^0x[0-9a-fA-F]{40}$"
+    },
+    "private_key": {
+      "hex": "^[0-9a-fA-F]{64}$",
+      "with_0x": "^0x[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "uncompressed": "^[0-9a-fA-F]{128}$",
+      "with_0x": "^0x[0-9a-fA-F]{128}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  },
+  "cronos": {
+    "address": {
+      "standard": "^0x[0-9a-fA-F]{40}$",
+      "checksum": "^0x[0-9a-fA-F]{40}$"
+    },
+    "private_key": {
+      "hex": "^[0-9a-fA-F]{64}$",
+      "with_0x": "^0x[0-9a-fA-F]{64}$"
+    },
+    "public_key": {
+      "uncompressed": "^[0-9a-fA-F]{128}$",
+      "with_0x": "^0x[0-9a-fA-F]{128}$"
+    },
+    "mnemonic": {
+      "bip39_12": "^([a-z]+ ){11}[a-z]+$",
+      "bip39_15": "^([a-z]+ ){14}[a-z]+$",
+      "bip39_18": "^([a-z]+ ){17}[a-z]+$",
+      "bip39_21": "^([a-z]+ ){20}[a-z]+$",
+      "bip39_24": "^([a-z]+ ){23}[a-z]+$"
+    }
+  }
+}
